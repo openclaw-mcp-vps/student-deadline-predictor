@@ -1,0 +1,5 @@
+// This file exists only to preserve the original planned project structure.
+// Runtime data access in this project intentionally uses direct SQL via `pg`
+// (see `lib/database.ts`) to comply with the no-heavy-ORM deployment rule.
+
+// No Prisma models are defined.
